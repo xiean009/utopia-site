@@ -1,9 +1,23 @@
 # utopia-site
 
-The Road to Revolution（革命之路，多人政治沙盒游戏，Unreal Engine 5 + Epic Online Services）的官方信息页，通过 GitHub Pages 发布。仓库/工程内部代号仍为 Utopia，对外产品名为 The Road to Revolution。
+Official information site for **The Road to Revolution** (革命之路, a multiplayer
+political sandbox game built on Unreal Engine 5 and Epic Online Services),
+published with GitHub Pages. The project's internal codename is still
+"Utopia" (repository and engine module names); the player-facing product name
+is **The Road to Revolution** everywhere else.
 
-- 主页：`index.html`（中英立项说明、当前状态、联系方式）
-- 隐私政策：`privacy.html`（中英双语）
-- 徽标：`logo.png`（512×512）与 `logo-128.png`（128×128，Epic 开发者门户 Application 徽标要求的尺寸）
+- Home page: `index.html` (project overview, current status, contact)
+- Privacy policy: `privacy.html` (bilingual: Chinese and English; covers
+  account data, voice chat, game data, third-party services, retention,
+  children's privacy and user rights)
+- Logo: `logo.png` (512×512) and `logo-128.png` (128×128, the size requested
+  by the Epic Developer Portal application badge)
 
-发布方式：GitHub Pages，自定义域名 `theroadtorevolution.com`（`CNAME` 文件 + 注册商 DNS 解析）。改动推送后自动重新部署。
+Deployment: GitHub Pages with the custom domain `theroadtorevolution.com`
+(`CNAME` file plus DNS records at the registrar). Pushes to `main`
+redeploy automatically.
+
+Live URLs:
+
+- Site: https://theroadtorevolution.com
+- Privacy policy: https://theroadtorevolution.com/privacy.html
