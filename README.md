@@ -6,4 +6,4 @@ The Road to Revolution（革命之路，多人政治沙盒游戏，Unreal Engine
 - 隐私政策：`privacy.html`（中英双语）
 - 徽标：`logo.png`（512×512）与 `logo-128.png`（128×128，Epic 开发者门户 Application 徽标要求的尺寸）
 
-发布方式：GitHub Pages，分支 `main`、根目录。改动推送后自动重新部署。
+发布方式：GitHub Pages，自定义域名 `theroadtorevolution.com`（`CNAME` 文件 + 注册商 DNS 解析）。改动推送后自动重新部署。
