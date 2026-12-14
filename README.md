@@ -1,6 +1,6 @@
 # utopia-site
 
-[Utopia](https://github.com/xiean009/utopia-site)（多人政治沙盒游戏，Unreal Engine 5 + Epic Online Services）的官方信息页，通过 GitHub Pages 发布。
+The Road to Revolution（革命之路，多人政治沙盒游戏，Unreal Engine 5 + Epic Online Services）的官方信息页，通过 GitHub Pages 发布。仓库/工程内部代号仍为 Utopia，对外产品名为 The Road to Revolution。
 
 - 主页：`index.html`（中英立项说明、当前状态、联系方式）
 - 隐私政策：`privacy.html`（中英双语）
